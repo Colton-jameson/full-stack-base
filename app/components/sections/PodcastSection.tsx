@@ -5,6 +5,8 @@ import { SectionShell } from "../SectionShell";
 export interface PodcastEpisode {
   title: string;
   url: string;
+  /** Optional local image (e.g. "/podcast-sam.jpeg"). Falls back to the YouTube thumbnail. */
+  thumbnail?: string;
   description?: string;
 }
 
@@ -23,7 +25,9 @@ export function PodcastSection({ title, data }: { title: string; data: PodcastDa
       <div className="space-y-4">
         {data.episodes.map((episode) => {
           const videoId = getYouTubeId(episode.url);
-          const thumbnail = videoId
+          const thumbnail = episode.thumbnail
+            ? episode.thumbnail
+            : videoId
             ? `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`
             : null;
 

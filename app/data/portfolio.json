@@ -864,11 +864,13 @@
         "episodes": [
           {
             "title": "Agents, Jobs, and Startups with Sam Kaplan, Founder of Remix (YC W26)",
-            "url": "https://youtu.be/JzbqLMN8hbw"
+            "url": "https://youtu.be/JzbqLMN8hbw",
+            "thumbnail": "/podcast-sam.jpeg"
           },
           {
             "title": "AI Workflows, Startups, and Hypergrowth with Deepanshu, Founding Engineer at Further AI (YC, a16z)",
-            "url": "https://youtu.be/AC-4aVco5w8"
+            "url": "https://youtu.be/AC-4aVco5w8",
+            "thumbnail": "/podcast-deep.jpeg"
           }
         ]
       }
